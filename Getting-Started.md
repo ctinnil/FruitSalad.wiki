@@ -21,4 +21,4 @@ jupyter notebook  --NotebookApp.allow_origin='https://colab.research.google.com'
 
 Now go to Colab, click the "Connect" button, select "Connect to local runtime", and enter the URL yelled by the last command from the previous batch.
 
-/Users/cavalli/Downloads/1.png
+![connect to local](https://github.com/ctinnil/FruitSalad/blob/main/res/connect_to_local_runtime_colab.png?raw=true)
